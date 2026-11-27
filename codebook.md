@@ -6,7 +6,7 @@
 |---|---|
 | `participant_id` | Anonymous row label assigned for this release. |
 | `condition` | Survey condition: `Mirroring` or `No mirroring`. |
-| `age` | Respondent age in years as reported, with one mirroring-condition entry corrected from 17 to 18 at the author’s instruction because it was a typo. |
+| `age` | Respondent age in years as reported. |
 | `Q5` | During the conversation, I felt that the AI assistant was genuinely interested in what I had to say. |
 | `Q6` | I felt important to the assistant during our interaction |
 | `Q7` | The assistant paid close attention to my thoughts and feelings. |
