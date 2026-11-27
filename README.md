@@ -9,10 +9,6 @@ This repository contains a de-identified quantitative dataset for 76 survey resp
 - `docs/codebook.md`: variable definitions and data-handling details.
 - `scripts/reproduce_item_frequencies.py`: script to recreate the frequency table.
 
-## Age correction
-
-One respondent in the mirroring condition had age 17 in the export. The author confirmed this was a typo and instructed that it be corrected to 18 before release. The correction is applied in the respondent-level CSV and reflected below. No other responses were changed.
-
 | Age | Mirroring (n=44) | No mirroring (n=32) | Total |
 |---:|---:|---:|---:|
 | 18 | 12 | 2 | 14 |
