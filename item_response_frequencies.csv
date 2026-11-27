@@ -1,0 +1,95 @@
+﻿condition,question,response_as_recorded,count,nonmissing_n,percent_of_nonmissing
+Mirroring,Q5,Agree,21,44,47.73
+Mirroring,Q5,Disagree,3,44,6.82
+Mirroring,Q5,Neutral,9,44,20.45
+Mirroring,Q5,Strongly Agree,11,44,25.00
+Mirroring,Q6,Agree,23,44,52.27
+Mirroring,Q6,Disagree,1,44,2.27
+Mirroring,Q6,Neutral,12,44,27.27
+Mirroring,Q6,Strongly Agree,8,44,18.18
+Mirroring,Q7,Agree,17,44,38.64
+Mirroring,Q7,Neutral,16,44,36.36
+Mirroring,Q7,Strongly Agree,11,44,25.00
+Mirroring,Q8,Agree,22,44,50.00
+Mirroring,Q8,"Agree, Strongly Agree",1,44,2.27
+Mirroring,Q8,Disagree,1,44,2.27
+Mirroring,Q8,Neutral,12,44,27.27
+Mirroring,Q8,Strongly Agree,8,44,18.18
+Mirroring,Q9,Agree,17,44,38.64
+Mirroring,Q9,Neutral,15,44,34.09
+Mirroring,Q9,Strongly Agree,11,44,25.00
+Mirroring,Q9,Strongly Disagree,1,44,2.27
+Mirroring,Q10,Agree,15,44,34.09
+Mirroring,Q10,Neutral,21,44,47.73
+Mirroring,Q10,Strongly Agree,8,44,18.18
+Mirroring,Q11,Agree,23,44,52.27
+Mirroring,Q11,Disagree,1,44,2.27
+Mirroring,Q11,Neutral,10,44,22.73
+Mirroring,Q11,Strongly Agree,10,44,22.73
+Mirroring,Q12,Agree,22,44,50.00
+Mirroring,Q12,Disagree,3,44,6.82
+Mirroring,Q12,Neutral,11,44,25.00
+Mirroring,Q12,Strongly Agree,8,44,18.18
+Mirroring,Q13,Agree,11,44,25.00
+Mirroring,Q13,Disagree,2,44,4.55
+Mirroring,Q13,Neutral,19,44,43.18
+Mirroring,Q13,Strongly Agree,12,44,27.27
+Mirroring,Q14,Agree,18,44,40.91
+Mirroring,Q14,Disagree,1,44,2.27
+Mirroring,Q14,Neutral,16,44,36.36
+Mirroring,Q14,Strongly Agree,8,44,18.18
+Mirroring,Q14,Strongly Disagree,1,44,2.27
+Mirroring,Q15,Agree,16,44,36.36
+Mirroring,Q15,Disagree,3,44,6.82
+Mirroring,Q15,"Disagree, Neutral",1,44,2.27
+Mirroring,Q15,Neutral,14,44,31.82
+Mirroring,Q15,"Neutral, Agree",1,44,2.27
+Mirroring,Q15,Strongly Agree,8,44,18.18
+Mirroring,Q15,Strongly Disagree,1,44,2.27
+No mirroring,Q5,Agree,16,32,50.00
+No mirroring,Q5,Disagree,3,32,9.38
+No mirroring,Q5,Neutral,7,32,21.88
+No mirroring,Q5,"Neutral, Agree",1,32,3.12
+No mirroring,Q5,Strongly Agree,5,32,15.62
+No mirroring,Q6,Agree,17,32,53.12
+No mirroring,Q6,Neutral,11,32,34.38
+No mirroring,Q6,Strongly Agree,4,32,12.50
+No mirroring,Q7,Agree,12,32,37.50
+No mirroring,Q7,Disagree,2,32,6.25
+No mirroring,Q7,Neutral,10,32,31.25
+No mirroring,Q7,"Neutral, Agree",1,32,3.12
+No mirroring,Q7,Strongly Agree,7,32,21.88
+No mirroring,Q8,Agree,13,32,40.62
+No mirroring,Q8,Disagree,3,32,9.38
+No mirroring,Q8,Neutral,11,32,34.38
+No mirroring,Q8,Strongly Agree,5,32,15.62
+No mirroring,Q9,Agree,11,32,34.38
+No mirroring,Q9,Disagree,2,32,6.25
+No mirroring,Q9,"Disagree, Neutral",1,32,3.12
+No mirroring,Q9,Neutral,13,32,40.62
+No mirroring,Q9,Strongly Agree,5,32,15.62
+No mirroring,Q10,Agree,9,32,28.12
+No mirroring,Q10,Disagree,4,32,12.50
+No mirroring,Q10,Neutral,15,32,46.88
+No mirroring,Q10,Strongly Agree,3,32,9.38
+No mirroring,Q10,Strongly Disagree,1,32,3.12
+No mirroring,Q11,Agree,14,32,43.75
+No mirroring,Q11,Disagree,2,32,6.25
+No mirroring,Q11,Neutral,9,32,28.12
+No mirroring,Q11,Strongly Agree,7,32,21.88
+No mirroring,Q12,Agree,13,32,40.62
+No mirroring,Q12,Neutral,12,32,37.50
+No mirroring,Q12,Strongly Agree,7,32,21.88
+No mirroring,Q13,Agree,11,32,34.38
+No mirroring,Q13,Neutral,14,32,43.75
+No mirroring,Q13,"Neutral, Agree",1,32,3.12
+No mirroring,Q13,Strongly Agree,6,32,18.75
+No mirroring,Q14,Agree,13,32,40.62
+No mirroring,Q14,Disagree,1,32,3.12
+No mirroring,Q14,Neutral,12,32,37.50
+No mirroring,Q14,Strongly Agree,6,32,18.75
+No mirroring,Q15,Agree,17,32,53.12
+No mirroring,Q15,Disagree,4,32,12.50
+No mirroring,Q15,Neutral,8,32,25.00
+No mirroring,Q15,Strongly Agree,2,32,6.25
+No mirroring,Q15,Strongly Disagree,1,32,3.12

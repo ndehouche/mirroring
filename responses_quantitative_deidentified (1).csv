@@ -1,0 +1,77 @@
+﻿participant_id,condition,age,Q5,Q6,Q7,Q8,Q9,Q10,Q11,Q12,Q13,Q14,Q15
+MIR-001,Mirroring,20,Agree,Agree,Agree,Neutral,Agree,Agree,Agree,Agree,Strongly Agree,Neutral,Neutral
+MIR-002,Mirroring,20,Agree,Agree,Agree,Agree,Neutral,Neutral,Agree,Agree,Neutral,Agree,Neutral
+MIR-003,Mirroring,24,Agree,Strongly Agree,Strongly Agree,Agree,Agree,Strongly Agree,Agree,Agree,Strongly Agree,Agree,Strongly Agree
+MIR-004,Mirroring,20,Strongly Agree,Strongly Agree,Strongly Agree,Agree,Agree,Neutral,Strongly Agree,Agree,Strongly Agree,Agree,Neutral
+MIR-005,Mirroring,20,Agree,Neutral,Agree,Agree,Neutral,Agree,Strongly Agree,Agree,Agree,Agree,Agree
+MIR-006,Mirroring,21,Strongly Agree,Agree,Strongly Agree,Neutral,Agree,Neutral,Agree,Agree,Neutral,Neutral,Neutral
+MIR-007,Mirroring,21,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Agree,Agree,Strongly Agree,Strongly Agree,Strongly Agree
+MIR-008,Mirroring,22,Strongly Agree,Strongly Agree,Agree,Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree
+MIR-009,Mirroring,20,Disagree,Neutral,Neutral,Neutral,Neutral,Neutral,Agree,Neutral,Neutral,Neutral,"Neutral, Agree"
+MIR-010,Mirroring,19,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral
+MIR-011,Mirroring,19,Strongly Agree,Agree,Agree,Strongly Agree,Strongly Agree,Neutral,Neutral,Agree,Neutral,Agree,Neutral
+MIR-012,Mirroring,22,Strongly Agree,Agree,Strongly Agree,Strongly Agree,Agree,Neutral,Strongly Agree,Agree,Strongly Agree,Strongly Agree,Neutral
+MIR-013,Mirroring,20,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree
+MIR-014,Mirroring,20,Neutral,Neutral,Neutral,Neutral,Neutral,Agree,Agree,Neutral,Neutral,Neutral,Neutral
+MIR-015,Mirroring,19,Agree,Agree,Neutral,Agree,Agree,Neutral,Neutral,Disagree,Neutral,Neutral,"Disagree, Neutral"
+MIR-016,Mirroring,21,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree
+MIR-017,Mirroring,22,Agree,Agree,Strongly Agree,Agree,Strongly Agree,Agree,Agree,Agree,Agree,Agree,Agree
+MIR-018,Mirroring,18,Agree,Neutral,Neutral,Neutral,Neutral,Agree,Agree,Neutral,Neutral,Neutral,Disagree
+MIR-019,Mirroring,19,Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree
+MIR-020,Mirroring,20,Agree,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral,Agree,Neutral,Neutral,Disagree
+MIR-021,Mirroring,20,Disagree,Neutral,Neutral,Agree,Strongly Agree,Neutral,Strongly Agree,Strongly Agree,Disagree,Agree,Neutral
+MIR-022,Mirroring,20,Agree,Agree,Agree,Agree,Neutral,Neutral,Neutral,Neutral,Agree,Agree,Agree
+MIR-023,Mirroring,20,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral,Disagree,Neutral,Neutral,Strongly Disagree,Disagree
+MIR-024,Mirroring,18,Neutral,Neutral,Neutral,Neutral,Neutral,Agree,Agree,Neutral,Neutral,Agree,Neutral
+MIR-025,Mirroring,20,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral
+MIR-026,Mirroring,18,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree
+MIR-027,Mirroring,20,Neutral,Agree,Neutral,Agree,Neutral,Agree,Neutral,Agree,Neutral,Disagree,Agree
+MIR-028,Mirroring,18,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree
+MIR-029,Mirroring,19,Neutral,Agree,Agree,Agree,Agree,Neutral,Agree,Neutral,Agree,Agree,Agree
+MIR-030,Mirroring,28,Neutral,Agree,Neutral,Agree,Agree,Neutral,Agree,Neutral,Neutral,Neutral,Neutral
+MIR-031,Mirroring,18,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree
+MIR-032,Mirroring,19,Strongly Agree,Agree,Neutral,Agree,Strongly Agree,Strongly Agree,Agree,Strongly Agree,Agree,Agree,Agree
+MIR-033,Mirroring,20,Agree,Strongly Agree,Neutral,Agree,Strongly Agree,Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree
+MIR-034,Mirroring,21,Strongly Agree,Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree
+MIR-035,Mirroring,18,Agree,Neutral,Agree,Neutral,Agree,Neutral,Neutral,Agree,Neutral,Neutral,Agree
+MIR-036,Mirroring,18,Agree,Agree,Strongly Agree,Agree,Neutral,Neutral,Neutral,Neutral,Agree,Neutral,Agree
+MIR-037,Mirroring,20,Agree,Agree,Agree,Agree,Neutral,Neutral,Agree,Agree,Neutral,Neutral,Agree
+MIR-038,Mirroring,18,Agree,Agree,Agree,"Agree, Strongly Agree",Agree,Agree,Agree,Agree,Agree,Agree,Agree
+MIR-039,Mirroring,20,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree
+MIR-040,Mirroring,18,Strongly Agree,Agree,Agree,Strongly Agree,Agree,Neutral,Agree,Agree,Strongly Agree,Agree,Agree
+MIR-041,Mirroring,18,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral,Disagree,Neutral,Neutral,Strongly Disagree
+MIR-042,Mirroring,18,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Neutral,Neutral,Neutral
+MIR-043,Mirroring,18,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Neutral,Neutral,Neutral
+MIR-044,Mirroring,21,Disagree,Disagree,Neutral,Disagree,Strongly Disagree,Neutral,Agree,Disagree,Disagree,Agree,Agree
+NOM-001,No mirroring,20,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Neutral,Agree,Agree,Agree
+NOM-002,No mirroring,20,Agree,Agree,Strongly Agree,Agree,Agree,Agree,Strongly Agree,Strongly Agree,Agree,Strongly Agree,Agree
+NOM-003,No mirroring,21,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Agree,Neutral,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Agree
+NOM-004,No mirroring,20,Agree,Agree,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral
+NOM-005,No mirroring,20,Agree,Agree,Agree,Agree,Agree,Agree,Neutral,Agree,Neutral,Agree,Agree
+NOM-006,No mirroring,22,Agree,Agree,Agree,Agree,Neutral,Neutral,Agree,Agree,"Neutral, Agree",Neutral,Disagree
+NOM-007,No mirroring,19,Agree,Neutral,Agree,Agree,Neutral,Neutral,Neutral,Strongly Agree,Agree,Agree,Agree
+NOM-008,No mirroring,20,Agree,Agree,Agree,Agree,Neutral,Neutral,Agree,Agree,Strongly Agree,Agree,Agree
+NOM-009,No mirroring,20,Agree,Agree,"Neutral, Agree",Neutral,Neutral,Neutral,Neutral,Agree,Agree,Agree,Agree
+NOM-010,No mirroring,21,Agree,Neutral,Strongly Agree,Neutral,Neutral,Neutral,Neutral,Neutral,Neutral,Agree,Agree
+NOM-011,No mirroring,20,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree
+NOM-012,No mirroring,23,Disagree,Neutral,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Agree
+NOM-013,No mirroring,24,Agree,Agree,Agree,Disagree,Agree,Agree,Agree,Agree,Agree,Agree,Agree
+NOM-014,No mirroring,21,Strongly Agree,Strongly Agree,Disagree,Agree,Agree,Neutral,Agree,Agree,Agree,Neutral,Disagree
+NOM-015,No mirroring,20,Neutral,Agree,Neutral,Disagree,Agree,Neutral,Agree,Agree,Neutral,Disagree,Neutral
+NOM-016,No mirroring,21,Agree,Strongly Agree,Strongly Agree,Agree,Strongly Agree,Agree,Agree,Agree,Agree,Agree,Agree
+NOM-017,No mirroring,22,Neutral,Agree,Strongly Agree,Strongly Agree,Strongly Agree,Disagree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Agree
+NOM-018,No mirroring,18,Neutral,Neutral,Disagree,Neutral,Neutral,Neutral,Disagree,Agree,Neutral,Strongly Agree,Neutral
+NOM-019,No mirroring,20,Strongly Agree,Neutral,Neutral,Neutral,Neutral,Neutral,Strongly Agree,Neutral,Neutral,Neutral,Neutral
+NOM-020,No mirroring,19,"Neutral, Agree",Agree,Neutral,Neutral,Disagree,Agree,Neutral,Neutral,Agree,Neutral,Neutral
+NOM-021,No mirroring,18,Neutral,Neutral,Agree,Neutral,Neutral,Disagree,Neutral,Neutral,Neutral,Neutral,Neutral
+NOM-022,No mirroring,19,Agree,Neutral,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree
+NOM-023,No mirroring,21,Neutral,Neutral,Agree,Agree,Agree,Strongly Disagree,Agree,Neutral,Neutral,Neutral,Strongly Disagree
+NOM-024,No mirroring,19,Neutral,Agree,Neutral,Agree,Neutral,Neutral,Agree,Neutral,Neutral,Neutral,Neutral
+NOM-025,No mirroring,21,Neutral,Agree,Neutral,Neutral,Neutral,Disagree,Disagree,Neutral,Agree,Neutral,Disagree
+NOM-026,No mirroring,20,Disagree,Neutral,Neutral,Neutral,Neutral,Neutral,Agree,Agree,Neutral,Neutral,Neutral
+NOM-027,No mirroring,19,Agree,Neutral,Neutral,Neutral,Disagree,Neutral,Agree,Neutral,Neutral,Agree,Agree
+NOM-028,No mirroring,21,Agree,Agree,Neutral,Agree,Neutral,Agree,Agree,Agree,Neutral,Agree,Strongly Agree
+NOM-029,No mirroring,20,Strongly Agree,Agree,Agree,Disagree,Strongly Agree,Strongly Agree,Strongly Agree,Strongly Agree,Neutral,Neutral,Agree
+NOM-030,No mirroring,22,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree,Agree
+NOM-031,No mirroring,19,Disagree,Neutral,Neutral,Neutral,"Disagree, Neutral",Disagree,Neutral,Neutral,Neutral,Neutral,Disagree
+NOM-032,No mirroring,20,Agree,Agree,Agree,Strongly Agree,Agree,Neutral,Neutral,Neutral,Strongly Agree,Agree,Agree
